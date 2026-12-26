@@ -19,10 +19,10 @@ integer previous_state;
 integer current_state;
 integer i, j;
 
-    countdown_fsm #(
-        .START_VALUE(3),
-        .TICK_CYCLES(2)
-    ) dut (
+  countdown_fsm #(
+    .START_VALUE(10),
+    .TICK_CYCLES(2)
+) dut (
         .clk(clk),
         .reset(reset),
         .start(start),

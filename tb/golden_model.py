@@ -2,7 +2,7 @@
 # Golden Model Countdown Timer
 # Referensi perilaku FSM berdasarkan siklus clock
 
-START_VALUE = 3
+START_VALUE = 10
 TICK_CYCLES = 2
 
 IDLE = 0
@@ -76,7 +76,7 @@ test_inputs = [
 ]
 
 # Lanjutkan sampai timer selesai
-test_inputs += [(0, 0, 0, 0)] * 12
+test_inputs += [(0, 0, 0, 0)] * 25
 
 # Reset saat timer sudah FINISHED
 test_inputs += [
@@ -99,7 +99,7 @@ test_inputs += [
     (0, 0, 1, 0)
 ]
 
-# Resume saat timer masih IDLE
+# Resume saat timer masih PAUSED
 test_inputs += [
     (0, 0, 0, 1)
 ]
@@ -110,7 +110,7 @@ test_inputs += [
     (0, 0, 1, 0)
 ]
 
-# Start saat timer PAUSED (seharusnya tetap PAUSED)
+# Start saat timer PAUSED
 test_inputs += [
     (0, 1, 0, 0)
 ]
@@ -121,7 +121,7 @@ test_inputs += [
 ]
 
 # Lanjutkan countdown sampai FINISHED
-test_inputs += [(0, 0, 0, 0)] * 7
+test_inputs += [(0, 0, 0, 0)] * 25
 
 # Pause dan Resume saat FINISHED
 test_inputs += [
