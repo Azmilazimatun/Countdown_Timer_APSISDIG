@@ -1,0 +1,9 @@
+*.vcd
+*.vvp
+db/
+incremental_db/
+output_files/
+*.qws
+libreline/runs/
+*.tmp
+*.log

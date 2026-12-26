@@ -1,0 +1,58 @@
+VCD info: dumpfile countdown_compare.vcd opened for output.
+PASS siklus 0
+PASS siklus 1
+PASS siklus 2
+PASS siklus 3
+PASS siklus 4
+PASS siklus 5
+PASS siklus 6
+PASS siklus 7
+PASS siklus 8
+PASS siklus 9
+PASS siklus 10
+PASS siklus 11
+PASS siklus 12
+PASS siklus 13
+PASS siklus 14
+PASS siklus 15
+PASS siklus 16
+PASS siklus 17
+PASS siklus 18
+PASS siklus 19
+PASS siklus 20
+PASS siklus 21
+PASS siklus 22
+PASS siklus 23
+PASS siklus 24
+PASS siklus 25
+PASS siklus 26
+PASS siklus 27
+PASS siklus 28
+PASS siklus 29
+PASS siklus 30
+PASS siklus 31
+PASS siklus 32
+PASS siklus 33
+PASS siklus 34
+PASS siklus 35
+PASS siklus 36
+PASS siklus 37
+PASS siklus 38
+===== FSM STATE COVERAGE =====
+IDLE     : 4
+RUNNING  : 17
+PAUSED   : 5
+FINISHED : 13
+===== FSM TRANSITION COVERAGE =====
+State 0 -> State 0 : 1
+State 0 -> State 1 : 3
+State 1 -> State 0 : 1
+State 1 -> State 1 : 11
+State 1 -> State 2 : 3
+State 1 -> State 3 : 2
+State 2 -> State 1 : 3
+State 2 -> State 2 : 2
+State 3 -> State 0 : 1
+State 3 -> State 3 : 11
+SEMUA PENGUJIAN BERHASIL!
+tb/countdown_fsm_tb.sv:126: $finish called at 396000 (1ps)
