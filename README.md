@@ -2,17 +2,24 @@
 
 Perancangan Sistem Countdown Timer dengan Fitur Pause, Resume, Reset, dan Alarm Menggunakan Finite State Machine (FSM) Berbasis Verilog.
 
-## Struktur Folder
+Repository ini memiliki dua versi pengembangan:
 
-- `src/` : Kode utama FSM Countdown Timer.
-- `tb/` : Testbench dan golden model untuk pengujian.
-- `fpga/` : File implementasi FPGA dan konfigurasi pin.
-- `libreline/` : Konfigurasi implementasi ASIC menggunakan LibreLane.
-- `docs/` : Dokumentasi proyek.
+## 1. Countdown Timer 10 Seconds
+Folder: `versions/10_seconds/`
 
-## Pengujian
+Versi countdown dengan nilai awal 10 detik. Berisi source code, testbench, golden model, serta konfigurasi FPGA dan LibreLane.
 
+## 2. Countdown Timer 60 Seconds
+Folder: `versions/60_seconds/`
+
+Versi countdown dengan nilai awal 60 detik. Berisi source code, testbench, golden model, konfigurasi FPGA dan LibreLane, serta hasil simulasi dan pengujian.
+
+Versi ini juga dikembangkan menggunakan LibreLane dengan PDK SkyWater Sky130 untuk implementasi ASIC dan layout KLayout.
+
+## Implementasi dan Pengujian
 - Simulasi self-checking testbench.
-- Pemeriksaan lint menggunakan Verilator.
-- Kompilasi dan analisis timing menggunakan Quartus.
-- Implementasi ASIC menggunakan LibreLane dengan PDK SkyWater Sky130.
+- Lint menggunakan Verilator.
+- Kompilasi FPGA menggunakan Quartus.
+- Implementasi ASIC menggunakan LibreLane.
+- Layout menggunakan KLayout.
+- Verifikasi DRC dan LVS.

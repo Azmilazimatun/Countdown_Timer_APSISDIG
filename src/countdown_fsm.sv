@@ -1,6 +1,6 @@
 
 module countdown_fsm #(
-    parameter logic [3:0] START_VALUE = 4'd10,
+    parameter logic [5:0] START_VALUE = 6'd60,
     parameter TICK_CYCLES = 10
 )(
     input  logic clk,
@@ -9,7 +9,7 @@ module countdown_fsm #(
     input  logic pause,
     input  logic resume,
 
-    output logic [3:0] count,
+    output logic [5:0] count,
     output logic alarm
 );
 

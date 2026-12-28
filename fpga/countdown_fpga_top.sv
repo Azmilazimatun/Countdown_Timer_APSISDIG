@@ -6,12 +6,12 @@ module countdown_fpga_top (
     input  logic KEY_PAUSE,
     input  logic KEY_RESUME,
 
-    output logic [3:0] LED_COUNT,
+    output logic [5:0] LED_COUNT,
     output logic LED_ALARM
 );
 
     countdown_fsm #(
-        .START_VALUE(10),
+        .START_VALUE(6'd60),
         .TICK_CYCLES(50000000)
     ) timer_core (
         .clk(CLOCK_50),
