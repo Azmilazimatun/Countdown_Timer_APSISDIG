@@ -7,7 +7,7 @@ Repository ini memiliki dua versi pengembangan:
 ## 1. Countdown Timer 10 Seconds
 Folder: `versions/10_seconds/`
 
-Versi countdown dengan nilai awal 10 detik. Berisi source code, testbench, golden model, serta konfigurasi FPGA dan LibreLane.
+Versi countdown dengan nilai awal 10 detik. Berisi source code, testbench, golden model, konfigurasi LibreLane, serta source top-level FPGA.
 
 ## 2. Countdown Timer 60 Seconds
 Folder: `versions/60_seconds/`
